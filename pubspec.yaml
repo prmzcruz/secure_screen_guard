@@ -1,6 +1,6 @@
 name: secure_screen_guard
 description: Prevent screenshots and screen recording, shield app previews in the recent-apps switcher, and detect capture events on Android and iOS with a simple SecureScreenScope widget.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/prmzcruz/secure_screen_guard
 repository: https://github.com/prmzcruz/secure_screen_guard
 issue_tracker: https://github.com/prmzcruz/secure_screen_guard/issues

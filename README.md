@@ -108,17 +108,6 @@ await sub.cancel();
 - `SecureScreenGuard.onCaptureEvent` -> `Stream<ScreenCaptureEvent>`
 - `ScreenCaptureEventType`: `screenshotTaken`, `recordingStarted`, `recordingStopped`, `unknown`
 
-## Publishing Checklist
-
-Before publishing this template to pub.dev, update `YOUR_GITHUB_USERNAME` in `pubspec.yaml` and `ios/secure_screen_guard.podspec`, update `[Your Name or Organization]` in `LICENSE`, and run:
-
-```bash
-dart format .
-dart analyze
-flutter test
-dart pub publish --dry-run
-```
-
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.

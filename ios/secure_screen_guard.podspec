@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'secure_screen_guard'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.summary          = 'Prevent screenshots and screen recording and shield app previews on iOS.'
   s.description      = <<-DESC
 Protects sensitive Flutter screens on iOS using a secure layer, an app-switcher blur overlay, and screenshot/recording event notifications.
