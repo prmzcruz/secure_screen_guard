@@ -1,0 +1,35 @@
+name: secure_screen_guard
+description: Prevent screenshots and screen recording, shield app previews in the recent-apps switcher, and detect capture events on Android and iOS with a simple SecureScreenScope widget.
+version: 1.0.0
+homepage: https://github.com/prmzcruz/secure_screen_guard
+repository: https://github.com/prmzcruz/secure_screen_guard
+issue_tracker: https://github.com/prmzcruz/secure_screen_guard/issues
+topics:
+  - security
+  - screenshot
+  - screen-recording
+  - privacy
+  - flag-secure
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.secure_screen_guard
+        pluginClass: SecureScreenGuardPlugin
+      ios:
+        pluginClass: SecureScreenGuardPlugin
